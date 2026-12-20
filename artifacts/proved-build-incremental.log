@@ -1,0 +1,42 @@
+Starting local Bazel server (9.3.1) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: 
+Analyzing: target //:rattle_json (2 packages loaded)
+Analyzing: target //:rattle_json (5 packages loaded, 6 targets configured)
+Analyzing: target //:rattle_json (5 packages loaded, 6 targets configured)
+
+Analyzing: target //:rattle_json (7 packages loaded, 27 targets configured)
+
+Analyzing: target //:rattle_json (35 packages loaded, 186 targets configured)
+
+Analyzing: target //:rattle_json (47 packages loaded, 1400 targets configured)
+
+Analyzing: target //:rattle_json (53 packages loaded, 4497 targets configured)
+
+Analyzing: target //:rattle_json (64 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (111 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (129 packages loaded, 4714 targets configured)
+
+Analyzing: target //:rattle_json (143 packages loaded, 5362 targets configured)
+
+Analyzing: target //:rattle_json (147 packages loaded, 6520 targets configured)
+
+Analyzing: target //:rattle_json (162 packages loaded, 7522 targets configured)
+
+Analyzing: target //:rattle_json (174 packages loaded, 8159 targets configured)
+
+INFO: Analyzed target //:rattle_json (174 packages loaded, 8296 targets configured).
+[1 / 1] no actions running
+INFO: Found 1 target...
+Target //:rattle_json up-to-date:
+  bazel-bin/rattle_json
+INFO: Elapsed time: 27.966s, Critical Path: 4.97s
+INFO: 1 process: 58 action cache hit, 1 internal.
+INFO: Build completed successfully, 1 total action
+proved_build_seconds=28

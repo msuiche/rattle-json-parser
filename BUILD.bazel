@@ -1,0 +1,10 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+# This is the release artifact. Proofs are never skipped.
+rattle_binary(
+    name = "rattle_json",
+    srcs = ["src/main.rs"],
+    root = "src/main.rs",
+    o3 = True,
+    deps = ["@rattle//library/std"],
+)

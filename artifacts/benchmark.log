@@ -1,0 +1,14 @@
+{
+  "node": "v26.15.1",
+  "bytes": 1589,
+  "iterations": 30,
+  "native": {
+    "label": "native JSON.parse",
+    "milliseconds": 0.009744633333333334
+  },
+  "isolated": {
+    "label": "isolated Rattle parse",
+    "milliseconds": 61.08959146666667
+  },
+  "ratio": 6269.049781247114
+}

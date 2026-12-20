@@ -1,0 +1,186 @@
+2026/12/20 08:07:34 Downloading https://releases.bazel.build/9.3.1/release/bazel-9.3.1-linux-x86_64...
+2026/12/20 08:07:44 Signed by Bazel Developer (Bazel APT repository key) <bazel-dev@googlegroups.com>
+Extracting Bazel installation...
+Starting local Bazel server (9.3.1) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Loading: 0 packages loaded
+    currently loading: 
+Analyzing: target //:rattle_json (1 packages loaded)
+Analyzing: target //:rattle_json (5 packages loaded, 6 targets configured)
+Analyzing: target //:rattle_json (5 packages loaded, 6 targets configured)
+
+Analyzing: target //:rattle_json (7 packages loaded, 27 targets configured)
+
+Analyzing: target //:rattle_json (36 packages loaded, 256 targets configured)
+
+Analyzing: target //:rattle_json (52 packages loaded, 4053 targets configured)
+
+Analyzing: target //:rattle_json (53 packages loaded, 4497 targets configured)
+
+Analyzing: target //:rattle_json (60 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (64 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (68 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (77 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (110 packages loaded, 4499 targets configured)
+
+Analyzing: target //:rattle_json (120 packages loaded, 4643 targets configured)
+
+Analyzing: target //:rattle_json (132 packages loaded, 4999 targets configured)
+
+Analyzing: target //:rattle_json (133 packages loaded, 5091 targets configured)
+
+Analyzing: target //:rattle_json (144 packages loaded, 6309 targets configured)
+
+Analyzing: target //:rattle_json (155 packages loaded, 7576 targets configured)
+
+Analyzing: target //:rattle_json (160 packages loaded, 7858 targets configured)
+
+Analyzing: target //:rattle_json (160 packages loaded, 7858 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 7993 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (170 packages loaded, 8021 targets configured)
+
+Analyzing: target //:rattle_json (174 packages loaded, 8195 targets configured)
+
+INFO: Analyzed target //:rattle_json (174 packages loaded, 8296 targets configured).
+[1 / 1] no actions running
+[5 / 59] Action external/rattle+/bazel/compiler_logic.hashes; 1s processwrapper-sandbox ... (3 actions running)
+[14 / 59] Running the interface step of @rattle//library/alloc:alloc; 0s processwrapper-sandbox ... (5 actions running)
+[18 / 59] Action external/rattle+/bazel/stated_logic.hashes; 1s processwrapper-sandbox ... (3 actions running)
+[21 / 59] Action external/rattle+/bazel/stated_logic.hashes; 2s processwrapper-sandbox
+[23 / 59] Action external/rattle+/bazel/linux_logic.hashes; 0s processwrapper-sandbox ... (2 actions running)
+[24 / 59] Checking the logic of @rattle//bazel:checked_logic; 1s processwrapper-sandbox
+[25 / 59] [Prepa] Checking the logic of @rattle//bazel:checked_linux_logic
+[25 / 59] Checking the logic of @rattle//bazel:checked_linux_logic; 1s processwrapper-sandbox ... (3 actions, 2 running)
+[26 / 59] Checking the contracts of @rattle//library/core:core; 5s processwrapper-sandbox ... (2 actions, 1 running)
+[26 / 59] Checking the contracts of @rattle//library/core:core; 16s processwrapper-sandbox ... (2 actions, 1 running)
+[26 / 59] Checking the contracts of @rattle//library/core:core; 20s processwrapper-sandbox ... (2 actions running)
+[27 / 59] Checking the theorem of @rattle//library/core:core.tests; 1s processwrapper-sandbox ... (4 actions, 1 running)
+[30 / 59] Checking the contracts of @rattle//library/os:os; 1s processwrapper-sandbox ... (3 actions, 2 running)
+[31 / 59] Checking the contracts of @rattle//library/os:os; 2s processwrapper-sandbox ... (5 actions, 1 running)
+[32 / 59] Checking the contracts of @rattle//library/alloc:alloc; 0s processwrapper-sandbox ... (5 actions, 3 running)
+[34 / 59] Checking the contracts of @rattle//library/alloc:alloc; 2s processwrapper-sandbox ... (5 actions, 4 running)
+[35 / 59] Checking the contracts of @rattle//library/alloc:alloc; 3s processwrapper-sandbox ... (5 actions, 4 running)
+[36 / 59] Checking the contracts of @rattle//library/alloc:alloc; 4s processwrapper-sandbox ... (7 actions, 5 running)
+[38 / 59] Checking the contracts of @rattle//library/alloc:alloc; 5s processwrapper-sandbox ... (5 actions, 4 running)
+[39 / 59] Checking the contracts of @rattle//library/alloc:alloc; 6s processwrapper-sandbox ... (5 actions, 3 running)
+[40 / 59] Checking the contracts of @rattle//library/alloc:alloc; 8s processwrapper-sandbox ... (5 actions, 4 running)
+[42 / 59] Checking the contracts of @rattle//library/heap:heap; 4s processwrapper-sandbox ... (4 actions, 3 running)
+[44 / 59] Checking the theorem of @rattle//library/alloc:alloc; 1s processwrapper-sandbox ... (5 actions, 3 running)
+[44 / 59] Checking the theorem of @rattle//library/alloc:alloc; 11s processwrapper-sandbox ... (5 actions, 3 running)
+[45 / 59] Checking the theorem of @rattle//library/alloc:alloc; 15s processwrapper-sandbox ... (5 actions, 2 running)
+[46 / 59] Checking the contracts of @rattle//library/std:std; 15s processwrapper-sandbox ... (5 actions, 2 running)
+[46 / 59] Checking the contracts of @rattle//library/std:std; 17s processwrapper-sandbox ... (5 actions, 3 running)
+[47 / 59] Checking the contracts of @rattle//library/std:std; 19s processwrapper-sandbox ... (4 actions, 2 running)
+[48 / 59] Checking the contracts of @rattle//library/std:std; 20s processwrapper-sandbox ... (3 actions, 1 running)
+[48 / 59] Checking the contracts of @rattle//library/std:std; 24s processwrapper-sandbox ... (3 actions, 2 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 1s processwrapper-sandbox ... (5 actions, 1 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 2s processwrapper-sandbox ... (5 actions, 1 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 12s processwrapper-sandbox ... (5 actions, 1 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 43s processwrapper-sandbox ... (5 actions, 1 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 73s processwrapper-sandbox ... (5 actions, 2 running)
+[49 / 59] Checking the theorem of @rattle//library/core:core; 75s processwrapper-sandbox ... (5 actions, 3 running)
+[52 / 59] Checking the theorem of //:rattle_json; 1s processwrapper-sandbox ... (3 actions, 2 running)
+[53 / 59] Checking the typing of @rattle//library/core:core; 4s processwrapper-sandbox ... (2 actions, 1 running)
+[53 / 59] Checking the typing of @rattle//library/core:core; 5s processwrapper-sandbox ... (2 actions running)
+[54 / 59] Checking the theorem of @rattle//library/std:std; 1s processwrapper-sandbox
+[54 / 59] Checking the theorem of @rattle//library/std:std; 11s processwrapper-sandbox
+[54 / 59] Checking the theorem of @rattle//library/std:std; 41s processwrapper-sandbox
+[55 / 59] [Prepa] Checking the typing of @rattle//library/std:std ... (2 actions, 0 running)
+[55 / 59] Checking the verdict of //:rattle_json; 1s processwrapper-sandbox ... (2 actions running)
+[56 / 59] Checking the typing of @rattle//library/std:std; 4s processwrapper-sandbox ... (2 actions, 1 running)
+[58 / 59] Checking the typing of @rattle//library/std:std; 5s processwrapper-sandbox
+INFO: Found 1 target...
+Target //:rattle_json up-to-date:
+  bazel-bin/rattle_json
+INFO: Elapsed time: 3623.877s, Critical Path: 233.53s
+INFO: 59 processes: 5 internal, 54 processwrapper-sandbox.
+INFO: Build completed successfully, 59 total actions
+proved_build_seconds=3635

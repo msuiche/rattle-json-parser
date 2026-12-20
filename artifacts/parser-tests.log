@@ -1,0 +1,22 @@
+✔ wrapper contains no native JSON.parse call (4.770184ms)
+✔ primitives and exact number behavior (592.42088ms)
+✔ arrays, objects, duplicate keys, and __proto__ (181.159173ms)
+✔ string escapes and lone UTF-16 surrogates survive (263.321305ms)
+✔ valid deeply nested input uses no recursive parser or decoder (83.047042ms)
+✔ malformed inputs throw SyntaxError (1573.804864ms)
+✔ ToString and reviver source behavior (54.27489ms)
+✔ reviver deletion and root replacement (204.655024ms)
+✔ reviver snapshots array length before callbacks (103.130331ms)
+✔ reviver uses intrinsic call, ToNumber, and nonthrowing false deletion (159.805367ms)
+✔ direct Symbol input has native error classification (0.663015ms)
+✔ decoder rejects a key without a value and invalid numbers (1424.035362ms)
+✔ native JSON.parse cannot be used as a fallback (352.759401ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5340.832194
+duration_seconds=5
